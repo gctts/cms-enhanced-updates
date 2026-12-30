@@ -240,10 +240,11 @@ services:
 
 ## 下载与挂载
 
-最新编译产物会随每次构建自动同步至本仓库 `main` 分支根目录，按你的 NAS / 服务器架构直接下载即可：
+最新编译产物会随每次构建自动同步至 **Latest Release** 与 `main` 分支根目录，按你的 NAS / 服务器架构下载即可：
 
-- **x86_64（amd64）**：[usercustomize.cpython-312-x86_64-linux-gnu.so](https://github.com/gctts/cms-enhanced-updates/raw/main/usercustomize.cpython-312-x86_64-linux-gnu.so)
-- **aarch64（arm64）**：[usercustomize.cpython-312-aarch64-linux-gnu.so](https://github.com/gctts/cms-enhanced-updates/raw/main/usercustomize.cpython-312-aarch64-linux-gnu.so)
+- **Latest Release**：[https://github.com/gctts/cms-enhanced-updates/releases/latest](https://github.com/gctts/cms-enhanced-updates/releases/latest)
+- **x86_64（amd64）直链**：[usercustomize.cpython-312-x86_64-linux-gnu.so](https://github.com/gctts/cms-enhanced-updates/raw/main/usercustomize.cpython-312-x86_64-linux-gnu.so)
+- **aarch64（arm64）直链**：[usercustomize.cpython-312-aarch64-linux-gnu.so](https://github.com/gctts/cms-enhanced-updates/raw/main/usercustomize.cpython-312-aarch64-linux-gnu.so)
 
 你可以：
 - 直接按原文件名挂载
